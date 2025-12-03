@@ -1,5 +1,5 @@
 # Hello World
-This is my home page! My name is Daniel Sillas and I am a student at [Cal State Fllerton](http://www.fullerton.edu/)and my major is mathematics with a concentration in probability and statistic.
+This is my home page! My name is Daniel Sillas and I am a student at [Cal State Fullerton](http://www.fullerton.edu/) and my major is mathematics with a concentration in probability and statistic.
 ## Computer Science Projects
 My GitHub page is http://github.com/danielsillas06.
 ## CPSC 120
